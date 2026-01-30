@@ -1,0 +1,57 @@
+{
+    "posts": [
+        {
+            "id": "1",
+            "title": "a title",
+            "views": 100,
+            "isDeleted": false
+        },
+        {
+            "id": "2",
+            "title": "another title",
+            "views": 200,
+            "isDeleted": false
+        },
+        {
+            "id": "3",
+            "title": "deleted title",
+            "views": "200",
+            "isDeleted": false
+        },
+        {
+            "id": "4",
+            "title": "teasda",
+            "views": "123",
+            "isDeleted": false
+        },
+        {
+            "id": "5",
+            "title": "ahaha",
+            "views": "400",
+            "isDeleted": true
+        }
+    ],
+    "comments": [
+        {
+            "id": "1",
+            "text": "a comment about post 1",
+            "postId": "1",
+            "isDeleted": false
+        },
+        {
+            "id": "2",
+            "text": "another comment about post 1",
+            "postId": "1",
+            "isDeleted": false
+        },
+        {
+            "id": "3",
+            "text": "123",
+            "postId": "sdasd",
+            "isDeleted": true
+        }
+    ],
+    "profile": {
+        "name": "typicode"
+    }
+}
